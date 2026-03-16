@@ -4,16 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VOLSKA | Premium Jewelry & Watches</title>
+
     <link rel="stylesheet" href="css/styles.css" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap"
       rel="stylesheet"
     />
   </head>
+
   <body>
-    <!-- Top promo banner -->
+    <!-- Promo -->
     <div class="promo-banner">
       <span>Up to 30% OFF Selected Styles</span>
       <button class="promo-cta" data-scroll-to="#catalog">
@@ -21,16 +25,16 @@
       </button>
     </div>
 
-    <!-- Sticky header -->
+    <!-- Header -->
     <header class="site-header">
       <div class="header-inner">
-        <button class="mobile-menu-toggle" aria-label="Toggle navigation">
-          <span></span><span></span>
-        </button>
-        <button class="brand" id="brand-home" aria-label="Go to homepage">
+        <button class="mobile-menu-toggle"><span></span><span></span></button>
+
+        <button class="brand" id="brand-home">
           <span class="brand-mark">V</span>
           <span class="brand-word">VOLSKA</span>
         </button>
+
         <nav class="primary-nav">
           <button class="nav-link" data-filter-category="all">All</button>
           <button class="nav-link" data-filter-category="watches">
@@ -44,28 +48,22 @@
             Bracelets
           </button>
         </nav>
+
         <div class="header-actions">
           <div class="search">
             <input
               id="search-input"
               type="search"
               placeholder="Search VOLSKA"
-              autocomplete="off"
             />
-            <button id="search-button" aria-label="Search">Search</button>
+            <button id="search-button">Search</button>
           </div>
-          <button
-            class="icon-button"
-            id="wishlist-button"
-            aria-label="Wishlist"
-          >
+
+          <button class="icon-button" id="wishlist-button">
             <span class="icon-heart"></span>
           </button>
-          <button
-            class="icon-button cart-button"
-            id="cart-button"
-            aria-label="Cart"
-          >
+
+          <button class="icon-button cart-button" id="cart-button">
             <span class="icon-bag"></span>
             <span class="cart-count" id="cart-count">0</span>
           </button>
@@ -74,103 +72,145 @@
     </header>
 
     <main>
-      <!-- Hero carousel -->
-      <section class="hero" aria-label="Current promotions">
+      <!-- HERO -->
+      <section class="hero">
         <div class="hero-carousel" id="hero-carousel">
+          <!-- SLIDE 1 -->
           <article class="hero-slide is-active">
             <div class="hero-copy">
               <p class="eyebrow">Spring Edit 2026</p>
+
               <h1>Spring Sale — Up to 30% Off Selected Styles</h1>
+
               <p class="hero-subtitle">
-                Crystal-embellished watches, luminous necklaces, and refined
+                Crystal-embellished watches, luminous necklaces and refined
                 rings designed to catch every light.
               </p>
+
               <div class="hero-actions">
                 <button class="btn-primary" data-scroll-to="#catalog">
                   Shop Spring Styles
                 </button>
+
                 <button class="btn-ghost" data-scroll-to="#about">
                   About VOLSKA
                 </button>
               </div>
             </div>
-            <div class="hero-visual hero-visual-1"></div>
+
+            <div class="hero-visual">
+              <img src="images/télécharger (43).jpg" />
+            </div>
           </article>
+
+          <!-- SLIDE 2 -->
           <article class="hero-slide">
             <div class="hero-copy">
               <p class="eyebrow">Signature Crystals</p>
+
               <h1>Signature Light, Defined by VOLSKA</h1>
+
               <p class="hero-subtitle">
                 Timeless silhouettes with a modern German edge, crafted for
                 everyday brilliance.
               </p>
+
               <div class="hero-actions">
                 <button class="btn-primary" data-filter-category="necklaces">
                   Shop Necklaces
                 </button>
+
                 <button class="btn-ghost" data-filter-category="rings">
                   Explore Rings
                 </button>
               </div>
             </div>
-            <div class="hero-visual hero-visual-2"></div>
+
+            <div class="hero-visual">
+              <img src="images/tail.jpg" />
+            </div>
           </article>
+
+          <!-- SLIDE 3 -->
           <article class="hero-slide">
             <div class="hero-copy">
               <p class="eyebrow">City Lights</p>
+
               <h1>VOLSKA Watches for After Dark</h1>
+
               <p class="hero-subtitle">
-                Minimal dials, crystal bezels, and interchangeable straps for
+                Minimal dials, crystal bezels and interchangeable straps for
                 every moment.
               </p>
+
               <div class="hero-actions">
                 <button class="btn-primary" data-filter-category="watches">
                   Shop Watches
                 </button>
+
                 <button class="btn-ghost" data-scroll-to="#catalog">
                   View All Jewelry
                 </button>
               </div>
             </div>
-            <div class="hero-visual hero-visual-3"></div>
+
+            <div class="hero-visual">
+              <img src="images/télécharger (41).jpg" />
+            </div>
           </article>
+
           <div class="hero-controls">
-            <button class="hero-prev" aria-label="Previous slide"></button>
-            <button class="hero-next" aria-label="Next slide"></button>
+            <button class="hero-prev"></button>
+            <button class="hero-next"></button>
           </div>
-          <div class="hero-dots" id="hero-dots" aria-hidden="true"></div>
+
+          <div class="hero-dots" id="hero-dots"></div>
         </div>
       </section>
 
-      <!-- Featured sections -->
+      <!-- FEATURED -->
       <section class="featured-section" id="featured">
         <header class="section-header">
           <h2>Featured Now</h2>
           <p>Luminous pieces curated for the season.</p>
         </header>
+
         <div class="featured-grid">
           <article class="featured-card">
-            <div class="featured-media featured-media-1"></div>
+            <div class="featured-media">
+              <img src="images/cat neck.jpg" />
+            </div>
+
             <div class="featured-copy">
               <p class="eyebrow">The VOLSKA Edit</p>
+
               <h3>Crystal Watches</h3>
+
               <p>
-                Sharp, architectural lines softened with precision-set crystals.
+                Sharp architectural lines softened with precision-set crystals.
               </p>
+
               <button class="text-link" data-filter-category="watches">
                 Shop watches
               </button>
             </div>
           </article>
+
           <article class="featured-card">
-            <div class="featured-media featured-media-2"></div>
+            <div class="featured-media">
+              <img src="images/pick diamond.jpg" />
+            </div>
+
             <div class="featured-copy">
               <p class="eyebrow">Layered Story</p>
+
               <h3>Necklaces & Bracelets</h3>
+
               <p>
-                Fine chains, bold links, and pavé details to stack or stand
+                Fine chains, bold links and pavé details to stack or stand
                 alone.
               </p>
+
               <button class="text-link" data-filter-category="necklaces">
                 Explore necklaces
               </button>
@@ -179,172 +219,58 @@
         </div>
       </section>
 
-      <!-- Catalog controls + products -->
+      <!-- CATALOG -->
       <section class="catalog" id="catalog">
         <header class="catalog-header">
           <div class="catalog-title-group">
             <h2>All Jewelry</h2>
             <p class="catalog-count" id="catalog-count">35 pieces</p>
           </div>
-          <div class="catalog-controls">
-            <div class="filters">
-              <button class="filter-toggle" id="filter-toggle">Filter</button>
-              <div class="filter-panel" id="filter-panel">
-                <div class="filter-group">
-                  <label for="filter-category">Category</label>
-                  <select id="filter-category">
-                    <option value="all">All</option>
-                    <option value="watches">Watches</option>
-                    <option value="necklaces">Necklaces</option>
-                    <option value="rings">Rings</option>
-                    <option value="bracelets">Bracelets</option>
-                  </select>
-                </div>
-                <div class="filter-group">
-                  <label for="filter-metal">Metal</label>
-                </div>
-                <div class="filter-group range-group">
-                  <label for="filter-price">Max price</label>
-                  <input
-                    id="filter-price"
-                    type="range"
-                    min="99"
-                    max="999"
-                    value="999"
-                  />
-                  <div class="range-value" id="filter-price-value">
-                    Up to $999
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="sort">
-              <label for="sort-select" class="sort-label">Sort</label>
-              <select id="sort-select">
-                <option value="featured">Featured</option>
-                <option value="price-asc">Price: Low to High</option>
-                <option value="price-desc">Price: High to Low</option>
-                <option value="newest">Newest</option>
-              </select>
-            </div>
-            <div
-              class="view-toggle"
-              role="radiogroup"
-              aria-label="Toggle product view"
-            >
-              <button
-                class="view-toggle-btn is-active"
-                id="grid-view-btn"
-                data-view="grid"
-                aria-pressed="true"
-              >
-                Grid
-              </button>
-              <button
-                class="view-toggle-btn"
-                id="list-view-btn"
-                data-view="list"
-                aria-pressed="false"
-              >
-                Swipe
-              </button>
-            </div>
-          </div>
         </header>
 
-        <!-- Product list -->
-        <div class="products-grid" id="products-grid" aria-live="polite"></div>
+        <div class="products-grid" id="products-grid"></div>
 
-        <!-- Swipe / single-item view (mobile Zara-like) -->
-        <div class="products-swipe" id="products-swipe" aria-live="polite">
-          <button
-            class="swipe-nav prev"
-            id="swipe-prev"
-            aria-label="Previous product"
-          ></button>
+        <div class="products-swipe" id="products-swipe">
+          <button class="swipe-nav prev" id="swipe-prev"></button>
+
           <div class="swipe-track">
             <div class="swipe-item-container" id="swipe-item-container"></div>
           </div>
-          <button
-            class="swipe-nav next"
-            id="swipe-next"
-            aria-label="Next product"
-          ></button>
+
+          <button class="swipe-nav next" id="swipe-next"></button>
+
           <div class="swipe-indicator" id="swipe-indicator"></div>
         </div>
       </section>
 
-      <!-- About VOLSKA -->
+      <!-- ABOUT -->
       <section class="about" id="about">
         <header class="section-header">
           <h2>About VOLSKA</h2>
         </header>
+
         <div class="about-layout">
           <div class="about-copy">
             <p>
               VOLSKA is a premium German-inspired jewelry house offering
-              watches, necklaces, rings, and bracelets. We blend timeless
-              European craftsmanship with a modern, architectural
-              sensibility—pieces that feel as considered as they look.
+              watches, necklaces, rings and bracelets.
             </p>
+
             <p>
-              Curated from top designers and ateliers, each style is selected
-              for its clarity of detail, precision setting, and enduring
-              comfort. Our mission is to make high-end jewelry accessible
-              through intuitive browsing, transparent pricing, and fast, secure
-              checkout.
+              We blend timeless European craftsmanship with modern architectural
+              sensibility.
             </p>
+
             <p>
               From luminous crystal watches to sculptural rings and barely-there
-              chains, VOLSKA invites you to build a collection that moves with
-              you—day to night, season to season.
+              chains.
             </p>
           </div>
-          <div class="about-media"></div>
-        </div>
-      </section>
 
-      <!-- Optional: map VOLSKA products to your own images -->
-      <!-- Replace # with actual image URLs; IDs must match script.js product IDs -->
-      <section id="volska-image-links" aria-hidden="true">
-        <ul>
-          <li>
-            <img src="Images/aquamorganite diamond necklace.jpg" alt="image" />
-          </li>
-          <li data-product-image="watch-noir" data-src="#"></li>
-          <li data-product-image="watch-lumen" data-src="#"></li>
-          <li data-product-image="watch-rhein" data-src="#"></li>
-          <li data-product-image="watch-licht" data-src="#"></li>
-          <li data-product-image="watch-metro" data-src="#"></li>
-          <li data-product-image="necklace-vienna" data-src="#"></li>
-          <li data-product-image="necklace-halo" data-src="#"></li>
-          <li data-product-image="necklace-licht" data-src="#"></li>
-          <li data-product-image="necklace-orbit" data-src="#"></li>
-          <li data-product-image="necklace-berlin" data-src="#"></li>
-          <li data-product-image="necklace-echo" data-src="#"></li>
-          <li data-product-image="ring-signet" data-src="#"></li>
-          <li data-product-image="ring-solitaire" data-src="#"></li>
-          <li data-product-image="ring-band" data-src="#"></li>
-          <li data-product-image="ring-orbit" data-src="#"></li>
-          <li data-product-image="ring-grid" data-src="#"></li>
-          <li data-product-image="ring-duo" data-src="#"></li>
-          <li data-product-image="bracelet-link" data-src="#"></li>
-          <li data-product-image="bracelet-tennis" data-src="#"></li>
-          <li data-product-image="bracelet-cuff" data-src="#"></li>
-          <li data-product-image="bracelet-chain" data-src="#"></li>
-          <li data-product-image="bracelet-minimal" data-src="#"></li>
-          <li data-product-image="bracelet-ribbon" data-src="#"></li>
-          <li data-product-image="set-watch-necklace" data-src="#"></li>
-          <li data-product-image="set-necklace-bracelet" data-src="#"></li>
-          <li data-product-image="set-ring-bracelet" data-src="#"></li>
-          <li data-product-image="set-stack" data-src="#"></li>
-          <li data-product-image="set-bracelet-duo" data-src="#"></li>
-          <li data-product-image="watch-mini" data-src="#"></li>
-          <li data-product-image="necklace-drop" data-src="#"></li>
-          <li data-product-image="ring-band-duo" data-src="#"></li>
-          <li data-product-image="bracelet-chain-fine" data-src="#"></li>
-          <li data-product-image="watch-atelier" data-src="#"></li>
-        </ul>
+          <div class="about-media">
+            <img src="images/télécharger (46).jpg" />
+          </div>
+        </div>
       </section>
     </main>
 
@@ -355,105 +281,12 @@
           <span class="brand-word">VOLSKA</span>
           <p>Everyday light, considered in detail.</p>
         </div>
-        <div class="footer-links">
-          <div class="footer-column">
-            <h4>About</h4>
-            <a href="#about">Our Story</a>
-            <a href="#catalog">Collections</a>
-          </div>
-          <div class="footer-column">
-            <h4>Help</h4>
-            <a href="#">Shipping & Returns</a>
-            <a href="#">Care Guide</a>
-          </div>
-          <div class="footer-column">
-            <h4>Legal</h4>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms & Conditions</a>
-          </div>
-          <div class="footer-column">
-            <h4>Connect</h4>
-            <a href="#">Instagram</a>
-            <a href="#">Pinterest</a>
-            <a href="#">Facebook</a>
-          </div>
-        </div>
       </div>
+
       <div class="footer-bottom">
-        <span>© <span id="year"></span> VOLSKA. All rights reserved.</span>
+        <span>© VOLSKA</span>
       </div>
     </footer>
-
-    <!-- Quick view modal -->
-    <div class="modal-backdrop" id="quickview-modal" aria-hidden="true">
-      <div
-        class="modal-dialog"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="quickview-title"
-      >
-        <button
-          class="modal-close"
-          id="quickview-close"
-          aria-label="Close"
-        ></button>
-        <div class="modal-media" id="quickview-media"></div>
-        <div class="modal-content">
-          <h2 id="quickview-title"></h2>
-          <p class="modal-category" id="quickview-category"></p>
-          <p class="modal-price" id="quickview-price"></p>
-          <p class="modal-meta" id="quickview-meta"></p>
-          <div class="modal-actions">
-            <button class="btn-primary" id="quickview-add">Add to Cart</button>
-            <button class="btn-ghost" id="quickview-wishlist">
-              Add to Wishlist
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Cart drawer -->
-    <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
-      <div class="cart-header">
-        <h2>Your cart</h2>
-        <button
-          class="cart-close"
-          id="cart-close"
-          aria-label="Close cart"
-        ></button>
-      </div>
-      <div class="cart-body">
-        <ul class="cart-items" id="cart-items"></ul>
-        <div class="cart-empty" id="cart-empty">Your cart is empty.</div>
-      </div>
-      <div class="cart-footer">
-        <div class="cart-summary">
-          <span>Total</span>
-          <span id="cart-total">$0</span>
-        </div>
-        <button class="btn-primary" id="checkout-button">Checkout</button>
-      </div>
-    </div>
-
-    <!-- Checkout overlay -->
-    <div class="modal-backdrop" id="checkout-modal" aria-hidden="true">
-      <div class="modal-dialog checkout-dialog" role="dialog" aria-modal="true">
-        <button
-          class="modal-close"
-          id="checkout-close"
-          aria-label="Close checkout"
-        ></button>
-        <h2>Secure Checkout</h2>
-        <p>
-          This is a demo checkout flow. In a full implementation, you would add
-          shipping details, payment methods, and order review here.
-        </p>
-        <button class="btn-primary" id="checkout-confirm">
-          Place simulated order
-        </button>
-      </div>
-    </div>
 
     <script src="js/script.js"></script>
   </body>
